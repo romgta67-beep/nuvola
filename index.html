@@ -480,7 +480,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
     return fetch(url,{method:'POST',mode:'no-cors',body:cuerpo}).catch(function(){});
   }
   // visita (una por sesión)
-  try{ if(!sessionStorage.getItem('nv_v')){ sessionStorage.setItem('nv_v','1');
+  try{ if(location.protocol!=='file:' && !/[?&]o=prueba/.test(location.search) && !sessionStorage.getItem('nv_v')){ sessionStorage.setItem('nv_v','1');
     enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':[esIG,innerWidth+'px',ref||'-'].join(' | ')});
   }}catch(e){}
 
@@ -493,12 +493,12 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
     var chips=caja.querySelector('.chips'), ok=caja.querySelector('.ok-encuesta');
     LUGARES.forEach(function(l){ var b=document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=l;
       b.onclick=function(){ chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')}); b.classList.add('on');
-        enviar(ALTA,{'entry.1878350509':'encuesta','entry.1676421252':localStorage.getItem('nv_mail')||'','entry.2067700846':origen,'entry.1499414981':l,'entry.1937923385':sesion});
+        enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'encuesta | '+l});
         ok.textContent='Gracias, apuntado.'; };
       chips.appendChild(b); });
     var txt='Mira esto: un spray de espuma para apagar un fuego pequeño en casa. Lo están fabricando y puedes apuntarte para que te avisen: '+WEB+'?o=wa';
     var wa=caja.querySelector('.btn-wa'); wa.href='https://wa.me/?text='+encodeURIComponent(txt);
-    wa.onclick=function(){ enviar(ALTA,{'entry.1878350509':'compartir','entry.1676421252':localStorage.getItem('nv_mail')||'','entry.2067700846':origen,'entry.1499414981':'whatsapp '+lugar,'entry.1937923385':sesion}); };
+    wa.onclick=function(){ enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'compartir | whatsapp | '+lugar}); };
     caja.classList.add('si');
   }
 
@@ -523,7 +523,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 
   // vídeos: anotar el clic
   document.querySelectorAll('[data-video]').forEach(function(a){ a.addEventListener('click',function(){
-    enviar(ALTA,{'entry.1878350509':'clic-video','entry.1676421252':'','entry.2067700846':origen,'entry.1499414981':a.getAttribute('data-video'),'entry.1937923385':sesion}); }); });
+    enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'clic-video | '+a.getAttribute('data-video')}); }); });
 
   // cabecera y barra fija
   var top=document.getElementById('top'), barra=document.getElementById('barra'), hero=document.querySelector('.hero form'), fin=document.getElementById('final');
