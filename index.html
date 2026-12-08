@@ -81,6 +81,10 @@ form.alta{display:grid;gap:10px;max-width:520px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 1em}
 .chip{font:inherit;font-size:.95rem;padding:.5em 1em;border-radius:999px;border:1.5px solid #c5d2e4;background:#fff;color:var(--texto);cursor:pointer}
 .chip.on{background:var(--azul);border-color:var(--azul);color:#fff}
+.premio{background:#FFF6E2;border:1px solid #F2D08A;border-radius:14px;padding:12px 14px;margin:0 0 1em;color:var(--texto)!important}
+.premio b{display:block;font-size:1.05rem}
+.enlace{display:flex;gap:8px;margin:.2em 0 .9em}
+.enlace input{flex:1;min-width:0;font:inherit;font-size:.9rem;padding:.55em .8em;border:1.5px solid #c5d2e4;border-radius:10px;background:var(--claro);color:var(--texto)}
 .btn-wa{background:#1f8f52;color:#fff;padding:.8em 1.2em;font-size:1rem}
 .btn-wa:hover{background:#187643}
 .ok-encuesta{font-size:.92rem;color:#1f8f52;min-height:1.3em}
@@ -91,7 +95,8 @@ form.alta{display:grid;gap:10px;max-width:520px}
 .franja div.d{display:flex;gap:12px;align-items:center;font-size:1rem}
 .franja strong{font-size:1.5rem;color:#fff;white-space:nowrap;min-width:4.6em}
 .franja span{color:#c9d5e6}
-@media(min-width:760px){.franja .wrap{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.franja .wrap{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.franja .wrap{grid-template-columns:repeat(4,1fr)}.franja strong{min-width:0;flex:none}.franja div.d{font-size:.95rem}}
 
 /* tarjetas */
 .rejilla{display:grid;gap:14px}
@@ -228,7 +233,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
           <label class="trampa">No rellenar <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
           <label class="consent"><input type="checkbox" name="ok" required> <span>Acepto que nuvola use mi correo solo para avisarme del lanzamiento. <a href="privacidad.html">Privacidad</a>.</span></label>
           <p class="error" aria-live="polite"></p>
-          <p class="micro">Al apuntarte te damos ya la guía «Qué hacer en el primer minuto de un fuego en casa». Sin compromiso de compra y te das de baja cuando quieras.</p>
+          <p class="micro">Los de la lista tendréis un <b>10 % de descuento</b> en la primera tanda. Al apuntarte te damos ya la guía «Qué hacer en el primer minuto de un fuego en casa». Sin compromiso de compra y te das de baja cuando quieras.</p>
         </form>
         <div class="gracias" aria-live="polite"></div>
       </div>
@@ -270,9 +275,10 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 
 <div class="franja">
   <div class="wrap">
-    <div class="d"><strong>+100.000</strong> <span>reproducciones de nuestros vídeos en Instagram</span></div>
+    <div class="d"><strong>+100.000</strong> <span>vistas de nuestros vídeos en Instagram</span></div>
     <div class="d"><strong>1.ª tanda</strong> <span>pequeña: la lista va por orden de llegada</span></div>
-    <div class="d"><strong>0 €</strong> <span>apuntarse es gratis y sin compromiso</span></div>
+    <div class="d"><strong>−10 %</strong> <span>para la lista en la primera tanda</span></div>
+    <div class="d"><strong>90 días</strong> <span>para devolverlo si no lo usas</span></div>
   </div>
 </div>
 
@@ -352,6 +358,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
           <li>Pensado para fuegos de sólidos (papel, tela, madera) y de aceite de cocina.</li>
           <li>Tamaño de bote de laca, para guardarlo en un cajón y usarlo con una mano.</li>
           <li>La primera tanda será pequeña y la lista tendrá prioridad, por orden de llegada.</li>
+          <li>Los de la lista tendréis un 10 % de descuento en la primera tanda, y un 15 % si alguien se apunta con vuestro enlace.</li>
+          <li>90 días para devolverlo: si no lo has usado y no te convence, te devolvemos el dinero.</li>
         </ul>
       </div>
       <div class="tarjeta">
@@ -411,7 +419,9 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
     <span class="eyebrow">Preguntas</span>
     <h2>lo que nos estáis preguntando</h2>
     <details><summary>¿Cuándo sale?</summary><p>Estamos fabricando la primera tanda. No te damos una fecha que no podamos cumplir: los de la lista recibiréis un correo en cuanto esté lista, antes de que se anuncie en ningún otro sitio.</p></details>
-    <details><summary>¿Cuánto va a costar?</summary><p>El precio aún no está cerrado. Será lo primero que sepa la lista, y podrás decidir entonces si lo quieres.</p></details>
+    <details><summary>¿Cuánto va a costar?</summary><p>El precio aún no está cerrado. Será lo primero que sepa la lista, y podrás decidir entonces si lo quieres. Los de la lista tendréis un 10 % de descuento sobre ese precio en la primera tanda.</p></details>
+    <details><summary>¿Cómo consigo el 15 %?</summary><p>Al apuntarte te damos tu enlace. Si al menos una persona se apunta a la lista con él, tu descuento sube del 10 % al 15 %. Vale para tu primer pedido de la primera tanda, con el correo con el que te apuntaste, y no se suma a otras ofertas.</p></details>
+    <details><summary>¿Y si no me convence?</summary><p>Tienes 90 días desde que lo recibes para devolverlo si no lo has usado, y te devolvemos el dinero. Si lo has tenido que usar en un fuego, cuéntanoslo: queremos saber cómo fue.</p></details>
     <details><summary>¿Me comprometo a algo si me apunto?</summary><p>No. Apuntarte es gratis. Te escribimos cuando esté disponible y tú decides si lo compras. Puedes darte de baja cuando quieras.</p></details>
     <details><summary>¿Sirve para una sartén con aceite?</summary><p>Está pensado para eso, entre otras cosas. Lo que nunca hay que echar a un aceite ardiendo es agua. Si puedes, apaga también el fuego de la cocina y tapa la sartén.</p></details>
     <details><summary>¿Y si el fuego es en algo enchufado?</summary><p>Si puedes, desenchúfalo o baja el diferencial primero. Te diremos con las pruebas en la mano si el bote final se puede usar sobre aparatos con corriente. Mientras no lo tengamos confirmado, no lo prometemos.</p></details>
@@ -452,6 +462,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
     <nav>
       <a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Instagram</a>
       <a href="privacidad.html">Privacidad</a>
+      <a href="aviso-legal.html">Aviso legal</a>
     </nav>
     <span>nuvola, 2026</span>
   </div>
@@ -469,8 +480,10 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
   var ref=host(document.referrer);
   if(ref===location.hostname) ref='';
   var origen=(q.get('o')||q.get('utm_source')||'').toLowerCase().slice(0,30);
+  var invita=(q.get('r')||'').replace(/[^a-z0-9]/gi,'').slice(0,12);
+  if(invita) origen='ref:'+invita;
   if(!origen){ origen = /instagram/.test(ref)?'ig' : /facebook|fb\./.test(ref)?'fb' : /whatsapp|wa\.me/.test(ref)?'wa' : ref?ref:'directo'; }
-  try{ var guardado=sessionStorage.getItem('nv_o'); if(guardado&&!q.get('o')) origen=guardado; else sessionStorage.setItem('nv_o',origen);}catch(e){}
+  try{ var guardado=sessionStorage.getItem('nv_o'); if(guardado&&!q.get('o')&&!invita) origen=guardado; else sessionStorage.setItem('nv_o',origen);}catch(e){}
   var sesion; try{ sesion=sessionStorage.getItem('nv_s'); if(!sesion){ sesion=Math.random().toString(36).slice(2,10); sessionStorage.setItem('nv_s',sesion);} }catch(e){ sesion='x'+Date.now(); }
   var esIG=/Instagram/.test(navigator.userAgent)?'ig-app':(/FBAN|FBAV/.test(navigator.userAgent)?'fb-app':'nav');
 
@@ -487,16 +500,23 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
   var LUGARES=['Cocina','Salón','Dormitorio','Garaje','Coche','Otro'];
   function gracias(caja,lugar){
     caja.innerHTML='<h3>Ya estás en la lista.</h3><p>Te escribiremos en cuanto la primera tanda esté lista. Mira también la carpeta de promociones por si acaso.</p>'+
+      '<p class="premio"><b>Tienes reservado un 10 % de descuento.</b>Si alguien se apunta con tu enlace, sube al 15 %.</p>'+
       '<p><a href="guia.html" target="_blank" rel="noopener" style="font-weight:600">Abrir tu guía: qué hacer en el primer minuto</a></p>'+
       '<p style="margin:0;color:var(--texto);font-weight:600">Una pregunta rápida: ¿dónde lo pondrías primero?</p><div class="chips"></div><p class="ok-encuesta"></p>'+
-      '<a class="btn btn-wa" target="_blank" rel="noopener">Pasárselo a alguien por WhatsApp</a>';
+      '<a class="btn btn-wa" target="_blank" rel="noopener">Pasar mi enlace por WhatsApp</a>'+
+      '<p style="margin:.9em 0 .2em;font-size:.9rem">O copia tu enlace:</p><div class="enlace"><input type="text" readonly aria-label="Tu enlace"><button type="button" class="chip">Copiar</button></div>';
     var chips=caja.querySelector('.chips'), ok=caja.querySelector('.ok-encuesta');
     LUGARES.forEach(function(l){ var b=document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=l;
       b.onclick=function(){ chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')}); b.classList.add('on');
         enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'encuesta | '+l});
         ok.textContent='Gracias, apuntado.'; };
       chips.appendChild(b); });
-    var txt='Mira esto: un spray de espuma para apagar un fuego pequeño en casa. Lo están fabricando y puedes apuntarte para que te avisen: '+WEB+'?o=wa';
+    var mio=WEB+'?r='+sesion;
+    var txt='Mira esto: un spray de espuma para apagar un fuego pequeño en casa. Lo están fabricando y si te apuntas a la lista tienes un 10 % de descuento: '+mio+'&o=wa';
+    var cajaEnlace=caja.querySelector('.enlace input'), copiar=caja.querySelector('.enlace button'); cajaEnlace.value=mio;
+    cajaEnlace.onfocus=function(){cajaEnlace.select()};
+    copiar.onclick=function(){ cajaEnlace.select(); var hecho=function(){copiar.textContent='Copiado'; enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'compartir | copiar | '+lugar});};
+      if(navigator.clipboard) navigator.clipboard.writeText(mio).then(hecho,function(){try{document.execCommand('copy');hecho()}catch(e){}}); else {try{document.execCommand('copy');hecho()}catch(e){}} };
     var wa=caja.querySelector('.btn-wa'); wa.href='https://wa.me/?text='+encodeURIComponent(txt);
     wa.onclick=function(){ enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'compartir | whatsapp | '+lugar}); };
     caja.classList.add('si');
