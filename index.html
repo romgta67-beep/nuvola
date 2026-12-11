@@ -35,6 +35,8 @@ section{padding:64px 0}
 .lead{font-size:1.12rem;color:var(--suave);max-width:40em}
 
 /* cabecera */
+.top.escondida{transform:translateY(-100%)}.top:focus-within{transform:none}
+@media (prefers-reduced-motion:no-preference){.top{transition:border-color .2s,transform .25s ease!important}}
 .top{position:sticky;top:0;z-index:20;background:rgba(244,247,251,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
 .top.sombra{border-bottom-color:var(--linea)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
@@ -63,6 +65,7 @@ section{padding:64px 0}
 /* formulario */
 form.alta{display:grid;gap:10px;max-width:520px}
 .campo{display:flex;flex-direction:column;gap:10px}
+.etiq{font-size:.88rem;font-weight:600;margin:0 0 -4px}
 .alta input[type=email]{font:inherit;font-size:1.05rem;width:100%;min-height:56px;padding:0 18px;border:1.5px solid #c5d2e4;border-radius:14px;background:#fff;color:var(--texto)}
 .alta input[type=email]:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 4px rgba(43,99,181,.15)}
 .alta .error{color:#b3261e;font-size:.92rem}
@@ -71,7 +74,7 @@ form.alta{display:grid;gap:10px;max-width:520px}
 .consent input{flex:none;width:20px;height:20px;margin-top:1px;accent-color:var(--azul)}
 .micro{font-size:.88rem;color:var(--suave)}
 .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-@media(min-width:560px){.campo{flex-direction:row}.campo input{flex:1}.campo .btn-p{flex:none}}
+@media(min-width:560px){.campo{flex-direction:row;flex-wrap:wrap}.etiq{flex:0 0 100%}.campo input{flex:1}.campo .btn-p{flex:none}}
 
 /* gracias */
 .gracias{display:none;background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:22px;max-width:520px}
@@ -214,7 +217,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Primera tanda en fabricación</span>
+      <span class="eyebrow">Spray de espuma para fuegos de casa</span>
       <h1>un fuego pequeño en casa, apagado en segundos.</h1>
       <p class="lead">nuvola es un spray de espuma que se usa como un bote de laca: apuntas a la base del fuego y aprietas. Cabe en un cajón de la cocina y se maneja con una mano.</p>
 
@@ -226,8 +229,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
       <div id="apuntarse">
         <form class="alta" data-lugar="portada" novalidate>
           <div class="campo">
-            <label class="trampa" for="e1">Tu correo</label>
-            <input id="e1" type="email" name="email" inputmode="email" autocomplete="email" placeholder="Tu correo electrónico" required>
+            <label class="etiq" for="e1">Tu correo</label>
+            <input id="e1" type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@correo.com" required>
             <button class="btn btn-p" type="submit">Avísame cuando salga</button>
           </div>
           <label class="trampa">No rellenar <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
@@ -441,8 +444,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
       <p class="lead">La primera tanda es pequeña. Si te apuntas ahora, te escribimos antes que a nadie cuando esté lista.</p>
       <form class="alta" data-lugar="final" novalidate>
         <div class="campo">
-          <label class="trampa" for="e2">Tu correo</label>
-          <input id="e2" type="email" name="email" inputmode="email" autocomplete="email" placeholder="Tu correo electrónico" required>
+          <label class="etiq" for="e2" style="color:#fff">Tu correo</label>
+          <input id="e2" type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@correo.com" required>
           <button class="btn btn-p" type="submit">Avísame cuando salga</button>
         </div>
         <label class="trampa">No rellenar <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
@@ -547,7 +550,9 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 
   // cabecera y barra fija
   var top=document.getElementById('top'), barra=document.getElementById('barra'), hero=document.querySelector('.hero form'), fin=document.getElementById('final');
+  var yAnt=scrollY; // levilayernn #41: se va al bajar y vuelve al subir
   function mirar(){ var y=scrollY; top.classList.toggle('sombra',y>4);
+    if(Math.abs(y-yAnt)>=8){ top.classList.toggle('escondida', y>yAnt && y>140); yAnt=y; }
     if(!barra||!barra.isConnected) return;
     var hb=hero.getBoundingClientRect().bottom, fr=fin.getBoundingClientRect().top;
     barra.classList.toggle('ver', hb<0 && fr>innerHeight*.7); }
