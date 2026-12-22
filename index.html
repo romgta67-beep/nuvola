@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="nuvola: un fuego pequeño en casa, apagado en segundos">
-<meta property="og:description" content="Spray de espuma que se usa con una mano. Lo estamos fabricando: apúntate y te avisamos el primero.">
+<meta property="og:description" content="Spray de espuma que se usa con una mano. Lo estamos preparando: apúntate y te avisamos el primero.">
 <meta property="og:image" content="https://extintoresnuvola.com/img/og.jpg">
 <meta property="og:url" content="https://extintoresnuvola.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -195,7 +195,7 @@ details p{padding:0 0 18px;color:var(--suave);font-size:1rem}
 footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:.92rem;color:var(--suave)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
 footer img{height:36px;width:auto}
-footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer nav{display:flex;gap:10px 18px;flex-wrap:wrap}footer a{display:inline-block;padding-block:4px}
 
 /* barra fija móvil */
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--linea);transform:translateY(110%);transition:transform .25s}
@@ -231,7 +231,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
       <div class="estado" role="note">
         <span class="punto" aria-hidden="true"></span>
         <svg class="mini" viewBox="40 36 160 460" role="img" aria-label="Dibujo del bote de nuvola: un spray azul del tamaño de un bote de laca"><use href="#bote-g"/></svg>
-        <div><b>Todavía no está a la venta: lo estamos fabricando.</b>Apúntate a la lista y, en cuanto lo tengamos, te escribimos los primeros para que puedas pedirlo.<small class="prov">Dibujo: diseño provisional del bote.</small></div>
+        <div><b>Todavía no está a la venta: lo estamos preparando.</b>Apúntate a la lista y, en cuanto lo tengamos, te escribimos los primeros para que puedas pedirlo.<small class="prov">Dibujo: diseño provisional del bote.</small></div>
       </div>
 
       <div id="apuntarse">
@@ -400,10 +400,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
         <span class="cap"><b>Cuando el fuego empieza en el cuarto de los niños</b><span>28.800 reproducciones</span></span>
       </a>
       <a class="video" href="https://www.instagram.com/reel/DgnCIq0TMCI/" target="_blank" rel="noopener" data-video="agua-spray">
-        <span class="par">
-          <img src="img/reel-agua.jpg" alt="Agua sobre una sartén con aceite ardiendo: una bola de fuego sube hasta el tejado" loading="lazy" width="540" height="960">
-          <img src="img/reel-aceite.jpg" alt="La misma sartén apagándose con un spray de espuma" loading="lazy" width="540" height="960">
-        </span>
+        <img src="img/reel-aceite.jpg" alt="Un fuego de aceite en una sartén apagándose con un spray de espuma" loading="lazy" width="540" height="960">
         <span class="etiqueta">Reel · hecho con IA</span><span class="play" aria-hidden="true"></span>
         <span class="cap"><b>Agua contra espuma en una sartén con aceite</b><span>8.900 reproducciones</span></span>
       </a>
@@ -431,7 +428,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
   <div class="wrap" style="max-width:780px">
     <span class="eyebrow">Preguntas</span>
     <h2>lo que nos estáis preguntando</h2>
-    <details><summary>¿Cuándo sale?</summary><p>Estamos fabricando la primera tanda. No te damos una fecha que no podamos cumplir: los de la lista recibiréis un correo en cuanto esté lista, antes de que se anuncie en ningún otro sitio.</p></details>
+    <details><summary>¿Cuándo sale?</summary><p>Estamos preparando la primera tanda. No te damos una fecha que no podamos cumplir: los de la lista recibiréis un correo en cuanto esté lista, antes de que se anuncie en ningún otro sitio.</p></details>
     <details><summary>¿Cuánto va a costar?</summary><p>El precio aún no está cerrado. Será lo primero que sepa la lista, y podrás decidir entonces si lo quieres. Los de la lista tendréis un 10 % de descuento sobre ese precio en la primera tanda.</p></details>
     <details><summary>¿Cómo consigo el 15 %?</summary><p>Al apuntarte te damos tu enlace. Si al menos una persona se apunta a la lista con él, tu descuento sube del 10 % al 15 %. Vale para tu primer pedido de la primera tanda, con el correo con el que te apuntaste, y no se suma a otras ofertas.</p></details>
     <details><summary>¿Y si no me convence?</summary><p>Tienes 90 días desde que lo recibes para devolverlo si no lo has usado, y te devolvemos el dinero. Si lo has tenido que usar en un fuego, cuéntanoslo: queremos saber cómo fue.</p></details>
@@ -525,7 +522,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
         ok.textContent='Gracias, apuntado.'; };
       chips.appendChild(b); });
     var mio=WEB+'?r='+sesion;
-    var txt='Mira esto: un spray de espuma para apagar un fuego pequeño en casa. Lo están fabricando y si te apuntas a la lista tienes un 10 % de descuento: '+mio+'&o=wa';
+    var txt='Mira esto: un spray de espuma para apagar un fuego pequeño en casa. Lo están preparando y si te apuntas a la lista tienes un 10 % de descuento: '+mio+'&o=wa';
     var cajaEnlace=caja.querySelector('.enlace input'), copiar=caja.querySelector('.enlace button'); cajaEnlace.value=mio;
     cajaEnlace.onfocus=function(){cajaEnlace.select()};
     copiar.onclick=function(){ cajaEnlace.select(); var hecho=function(){copiar.textContent='Copiado'; enviar(VISITA,{'entry.479835430':origen,'entry.270139150':sesion,'entry.1840826353':'compartir | copiar | '+lugar});};
