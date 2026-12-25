@@ -348,7 +348,7 @@ footer nav{display:flex;gap:10px 18px;flex-wrap:wrap}footer a{display:inline-blo
         <thead><tr><th></th><th>¿Sirve con aceite?</th><th>¿Se usa sin práctica?</th><th>¿Cómo queda la cocina?</th></tr></thead>
         <tbody>
           <tr><th>Agua</th><td data-h="¿Sirve con aceite?">No. Proyecta el aceite ardiendo y el fuego crece.</td><td data-h="¿Se usa sin práctica?">Sí, pero es justo lo que no hay que hacer.</td><td data-h="¿Cómo queda la cocina?">Mojada.</td></tr>
-          <tr><th>Extintor clásico de polvo</th><td data-h="¿Sirve con aceite?">Sí, si es del tipo adecuado.</td><td data-h="¿Se usa sin práctica?">Pesa más y mucha gente no sabe usarlo con los nervios.</td><td data-h="¿Cómo queda la cocina?">Llena de polvo fino por todas partes.</td></tr>
+          <tr><th>Extintor clásico de polvo</th><td data-h="¿Sirve con aceite?">No es el adecuado: para aceite, busca la letra F en la etiqueta.</td><td data-h="¿Se usa sin práctica?">Pesa más y mucha gente no sabe usarlo con los nervios.</td><td data-h="¿Cómo queda la cocina?">Llena de polvo fino por todas partes.</td></tr>
           <tr><th>Manta ignífuga</th><td data-h="¿Sirve con aceite?">Sí, para tapar la sartén.</td><td data-h="¿Se usa sin práctica?">Sí, si está colgada cerca.</td><td data-h="¿Cómo queda la cocina?">Limpia. Solo sirve para lo que se puede tapar.</td></tr>
           <tr class="nuestro"><th>nuvola (espuma)</th><td data-h="¿Sirve con aceite?">Pensado para fuegos de aceite de cocina.</td><td data-h="¿Se usa sin práctica?">Sí: se usa como un bote de laca.</td><td data-h="¿Cómo queda la cocina?">Espuma que se recoge con un trapo.</td></tr>
         </tbody>
@@ -543,7 +543,7 @@ footer nav{display:flex;gap:10px 18px;flex-wrap:wrap}footer a{display:inline-blo
       err.textContent=''; btn.disabled=true; btn.textContent='Apuntando...';
       var lugar=f.getAttribute('data-lugar');
       fetch(ALTA,{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.1878350509':'alta','entry.1676421252':mail,'entry.2067700846':origen,'entry.1499414981':lugar+' | '+esIG+' | '+(ref||'-'),'entry.1937923385':sesion})})
-      .then(function(){ try{localStorage.setItem('nv_mail',mail)}catch(e){}
+      .then(function(){ 
         f.style.display='none'; gracias(f.nextElementSibling,lugar);
         document.getElementById('barra').remove();
         document.querySelectorAll('[data-ir]').forEach(function(a){a.textContent='En la lista'}); })
