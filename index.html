@@ -3,478 +3,323 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>nuvola | spray de espuma para apagar un fuego pequeño en casa</title>
-<meta name="description" content="nuvola es un spray de espuma para apagar un fuego pequeño en casa con una mano. Apúntate a la lista y te avisamos el primero cuando salga.">
+<title>Nuvola | spray de espuma para apagar un fuego pequeño en casa</title>
+<meta name="description" content="Nuvola es un spray de espuma para apagar un fuego pequeño en casa con una mano. Apúntate a la lista y te avisamos antes que a nadie cuando salga.">
 <link rel="canonical" href="https://extintoresnuvola.com/">
 <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#14243B">
+<meta name="theme-color" content="#FBF8F3">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="nuvola: para apagar un fuego pequeño en casa antes de que crezca">
-<meta property="og:description" content="Spray de espuma que se usa con una mano. Lo estamos preparando: apúntate y te avisamos el primero.">
+<meta property="og:title" content="Nuvola: para apagar un fuego pequeño en casa antes de que crezca">
+<meta property="og:description" content="Spray de espuma que se usa con una mano. Lo estamos preparando: apúntate y te avisamos antes que a nadie.">
 <meta property="og:image" content="https://extintoresnuvola.com/img/og.jpg">
 <meta property="og:url" content="https://extintoresnuvola.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fuentes/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Jost;src:url(fuentes/jost-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--azul:#2B63B5;--azul-h:#24549b;--oscuro:#14243B;--acento:#F2B233;--claro:#F4F7FB;--linea:#dde5f0;--texto:#14243B;--suave:#4a5a72;--r:18px}
+:root{--papel:#FBF8F3;--piedra:#F1EBE1;--tinta:#17130F;--suave:#5C554C;--linea:#DFD7CA;--accion:#F2B233;--accion-h:#E3A11D}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Jost,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55;color:var(--texto);background:var(--claro)}
+body{font-family:Jost,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55;color:var(--tinta);background:var(--papel)}
 img,svg{display:block;max-width:100%}
-a{color:var(--azul)}
-h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.01em}
-h1{font-size:clamp(2.1rem,7.5vw,3.6rem)}
-h2{font-size:clamp(1.6rem,5.2vw,2.4rem);margin-bottom:.6em}
-h3{font-size:1.15rem;margin-bottom:.3em}
-.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
-section{padding:64px 0}
-.eyebrow{display:inline-flex;align-items:center;gap:.5em;font-size:.85rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--oscuro)}
-.eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--acento);box-shadow:0 0 0 4px rgba(242,178,51,.22)}
-.lead{font-size:1.12rem;color:var(--suave);max-width:40em}
+a{color:var(--tinta);text-underline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.1;letter-spacing:-.018em;text-wrap:balance}
+h1{font-size:clamp(2.15rem,4.6vw,3.9rem)}
+h2{font-size:clamp(1.8rem,3.4vw,2.8rem)}
+h3{font-size:1.25rem;letter-spacing:-.005em;line-height:1.25}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.lead{font-size:1.15rem;color:var(--suave);max-width:36em;margin-top:.8em}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
 
-/* cabecera */
+.top{position:sticky;top:0;z-index:20;background:var(--papel);border-bottom:1px solid transparent}
 .top.escondida{transform:translateY(-100%)}.top:focus-within{transform:none}
-@media (prefers-reduced-motion:no-preference){.top{transition:border-color .2s,transform .25s ease!important}}
-.top{position:sticky;top:0;z-index:20;background:rgba(244,247,251,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+@media (prefers-reduced-motion:no-preference){.top{transition:border-color .2s,transform .25s ease}}
 .top.sombra{border-bottom-color:var(--linea)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .top img{height:44px;width:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font:inherit;font-weight:600;border:0;border-radius:999px;cursor:pointer;text-decoration:none;transition:background .15s,transform .15s}
-.btn-s{background:var(--oscuro);color:#fff;padding:.55em 1.15em;font-size:.95rem;min-height:44px}
-.btn-s:hover{background:#0d1828}
-.btn-p{background:var(--azul);color:#fff;padding:.95em 1.4em;font-size:1.05rem;min-height:56px}
-.btn-p:hover{background:var(--azul-h)}
-.btn-p:active{transform:scale(.98)}
+.top nav{display:flex;gap:28px;align-items:center}
+.top nav a{text-decoration:none;font-size:1rem;display:inline-flex;align-items:center;min-height:44px}
+.top nav a:hover{text-decoration:underline}
+.top nav a[data-ir]{font-weight:600;text-decoration:underline}
+@media(max-width:759px){.top nav a:not([data-ir]){display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:600;border:0;border-radius:10px;cursor:pointer;text-decoration:none}
+.btn-p{background:var(--accion);color:var(--tinta);padding:.9em 1.5em;font-size:1.08rem;min-height:56px}
+.btn-p:hover{background:var(--accion-h)}
 .btn-p[disabled]{opacity:.7;cursor:wait}
 
-/* portada */
-.hero{padding:28px 0 48px}
-.hero .wrap{display:grid;gap:28px;align-items:center}
-.hero h1{margin:.35em 0 .4em}
-.estado{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--linea);border-radius:14px;padding:14px 16px;margin:18px 0 22px;font-size:1rem}
-.estado b{display:block}
-.estado .mini,.estado .prov{display:none}
-@media(max-width:899px){.estado{align-items:center;margin:12px 0 14px;padding:11px 14px;font-size:.95rem;line-height:1.4}.estado .mini{display:block;flex:none;width:42px;height:auto;filter:drop-shadow(0 8px 10px rgba(20,36,59,.18))}.estado .punto{display:none}.estado .prov{display:block;margin-top:.2em;font-size:.78rem;color:var(--suave)}}
-.estado .punto{flex:none;width:12px;height:12px;margin-top:7px;border-radius:50%;background:var(--acento);animation:latido 1.8s ease-in-out infinite}
-@keyframes latido{50%{box-shadow:0 0 0 7px rgba(242,178,51,0)}0%{box-shadow:0 0 0 0 rgba(242,178,51,.55)}}
-.bote{position:relative;display:grid;place-items:center;padding:10px 0}
-.bote svg{width:min(250px,48vw);height:auto;filter:drop-shadow(0 26px 30px rgba(20,36,59,.18))}
-.bote .nota{position:absolute;bottom:0;right:4%;font-size:.78rem;color:var(--suave);background:#fff;border:1px solid var(--linea);border-radius:999px;padding:.2em .8em}
-.halo{position:absolute;inset:6% 8%;border-radius:50%;background:radial-gradient(circle at 50% 45%,#dbe7f8 0,#e9f0fa 45%,rgba(244,247,251,0) 70%);z-index:-1}
+.hero{padding:0}
+.hero .foto{display:block;overflow:hidden;position:relative;margin:0}
+.hero .foto picture{display:block;height:100%}
+.hero .foto figcaption{position:absolute;left:12px;bottom:10px;padding:4px 10px;border-radius:6px;background:rgba(255,255,255,.88);color:#2B2622;font-size:.8125rem;line-height:1.4}
+.hero .foto img{width:100%;height:100%;object-fit:cover}
+.hero .texto{padding:24px 20px 44px}
+.hero .lead{margin-bottom:20px}
+.hero .estado{font-weight:600;margin-bottom:12px}
+@media(max-width:899px){.hero .foto{height:min(28svh,260px)}.hero .texto{padding-top:18px}.hero h1{font-size:clamp(1.8rem,8.2vw,2.3rem)}.hero .lead{font-size:1.05rem;margin:.5em 0 10px}}
+@media(min-width:900px){
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);min-height:min(740px,calc(100svh - 68px))}
+  .hero .foto{order:2}
+  .hero .texto{align-self:center;padding:56px 64px 56px max(20px,calc((100vw - 1160px)/2))}
+}
 
-/* formulario */
-form.alta{display:grid;gap:10px;max-width:520px}
+form.alta{display:grid;gap:12px;max-width:540px}
 .campo{display:flex;flex-direction:column;gap:10px}
-.etiq{font-size:.88rem;font-weight:600;margin:0 0 -4px}
-.alta input[type=email]{font:inherit;font-size:1.05rem;width:100%;min-height:56px;padding:0 18px;border:1.5px solid #c5d2e4;border-radius:14px;background:#fff;color:var(--texto)}
-.alta input[type=email]:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 4px rgba(43,99,181,.15)}
-.alta .error{color:#b3261e;font-size:.92rem}
+.etiq{font-size:1rem;font-weight:600;margin-bottom:-4px}
+.alta input[type=email]{font:inherit;font-size:1.05rem;width:100%;min-height:56px;padding:0 18px;border:1.5px solid #9C9284;border-radius:10px;background:#fff;color:var(--tinta)}
+.alta input[type=email]:focus{outline:3px solid var(--tinta);outline-offset:1px;border-color:var(--tinta)}
+.alta .error{color:#A3211A;font-size:1rem}
 .alta .error:empty{display:none}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;color:var(--suave);line-height:1.4}
-.consent a{color:var(--oscuro)}
-.consent input{flex:none;width:20px;height:20px;margin-top:1px;accent-color:var(--azul)}
-.micro{font-size:.88rem;color:var(--suave)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--suave);line-height:1.4}
+.consent input{flex:none;width:22px;height:22px;accent-color:var(--tinta)}
+.micro{font-size:.95rem;color:var(--suave)}
 .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media(min-width:560px){.campo{flex-direction:row;flex-wrap:wrap}.etiq{flex:0 0 100%}.campo input{flex:1}.campo .btn-p{flex:none}}
 
-/* gracias */
-.gracias{display:none;background:#fff;border:1px solid var(--linea);border-radius:var(--r);padding:22px;max-width:520px}
+.gracias{display:none;background:#fff;border:1px solid var(--linea);border-radius:12px;padding:24px;max-width:540px;color:var(--tinta)}
 .gracias.si{display:block}
-.gracias h3{font-size:1.35rem}
-.gracias p{color:var(--suave);margin:.3em 0 .9em}
+.gracias h3{font-size:1.4rem}
+.gracias p{color:var(--suave);margin:.4em 0 .9em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 1em}
-.chip{font:inherit;font-size:.95rem;padding:.5em 1em;border-radius:999px;border:1.5px solid #c5d2e4;background:#fff;color:var(--texto);cursor:pointer}
-.chip.on{background:var(--azul);border-color:var(--azul);color:#fff}
-.premio{background:#FFF6E2;border:1px solid #F2D08A;border-radius:14px;padding:12px 14px;margin:0 0 1em;color:var(--texto)!important}
-.premio b{display:block;font-size:1.05rem}
+.chip{font:inherit;font-size:1rem;min-height:44px;padding:0 1em;border-radius:8px;border:1.5px solid #9C9284;background:#fff;color:var(--tinta);cursor:pointer}
+.chip.on{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.premio{background:var(--piedra);border-radius:10px;padding:14px 16px;color:var(--tinta)!important}
+.premio b{display:block;font-size:1.08rem}
 .enlace{display:flex;gap:8px;margin:.2em 0 .9em}
-.enlace input{flex:1;min-width:0;font:inherit;font-size:.9rem;padding:.55em .8em;border:1.5px solid #c5d2e4;border-radius:10px;background:var(--claro);color:var(--texto)}
-.btn-wa{background:#1f8f52;color:#fff;padding:.8em 1.2em;font-size:1rem}
-.btn-wa:hover{background:#187643}
-.ok-encuesta{font-size:.92rem;color:#1f8f52;min-height:1.3em}
+.enlace input{flex:1;min-width:0;font:inherit;font-size:1rem;padding:.55em .8em;border:1.5px solid #9C9284;border-radius:8px;background:var(--papel);color:var(--tinta)}
+.btn-wa{background:#187643;color:#fff;padding:.8em 1.2em;font-size:1rem;min-height:48px}
+.ok-encuesta{font-size:1rem;color:#187643!important;min-height:1.3em}
 
-/* franja de pruebas */
-.franja{background:var(--oscuro);color:#fff;padding:22px 0}
-.franja .wrap{display:grid;gap:14px}
-.franja div.d{display:flex;gap:12px;align-items:center;font-size:1rem}
-.franja strong{font-size:1.5rem;color:#fff;white-space:nowrap;min-width:4.6em}
-.franja span{color:#c9d5e6}
-@media(min-width:760px){.franja .wrap{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1100px){.franja .wrap{grid-template-columns:repeat(4,1fr)}.franja strong{min-width:0;flex:none}.franja div.d{font-size:.95rem}}
+.usos{display:grid;gap:36px;margin-top:40px}
+.usos img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.usos h3{margin:18px 0 6px}
+.usos p{color:var(--suave)}
+@media(min-width:760px){.usos{grid-template-columns:repeat(3,1fr);gap:28px}}
+@media(max-width:759px){.usos{grid-auto-flow:column;grid-auto-columns:78%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none}.usos::-webkit-scrollbar{display:none}.usos>div{scroll-snap-align:start}}
+.pie-foto{font-size:.95rem;color:var(--suave);margin-top:20px}
 
-/* tarjetas */
-.rejilla{display:grid;gap:34px 28px}
-@media(min-width:640px){.rejilla.dos{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:900px){.rejilla.cuatro{grid-template-columns:repeat(4,1fr)}.rejilla.tres{grid-template-columns:repeat(3,1fr)}}
-.tarjeta{padding:0}
-.tarjeta p{color:var(--suave);font-size:1rem}
-.ico{width:44px;height:44px;border-radius:12px;background:#e8f0fb;display:grid;place-items:center;margin-bottom:14px}
-.ico svg{width:24px;height:24px;stroke:var(--azul);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ico .f{stroke:var(--acento)}
-.aviso{margin-top:14px;font-size:.95rem;color:var(--suave);background:#fff7e6;border:1px solid #f6dfa8;border-radius:12px;padding:12px 14px}
+.piedra{background:var(--piedra)}
+.pasos{counter-reset:p;list-style:none;display:grid;gap:28px;margin-top:40px}
+.pasos li{counter-increment:p;border-top:2px solid var(--tinta);padding-top:18px}
+.pasos li::before{content:counter(p);display:block;font-size:2.4rem;font-weight:600;line-height:1;margin-bottom:14px}
+.pasos p{color:var(--suave);margin-top:6px}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr);gap:40px}}
 
-/* pasos */
-.pasos{counter-reset:p;display:grid;gap:28px}
-@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
-.paso{position:relative;padding:4px 0 0 52px}
-.paso::before{counter-increment:p;content:counter(p);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;display:grid;place-items:center}
-.paso p{color:var(--suave);font-size:1rem}
-
-/* comparativa */
-.tabla{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;font-size:.95rem}
-.tabla th,.tabla td{padding:12px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--linea)}
-.tabla tr:last-child td{border-bottom:0}
-.tabla thead th{background:#eef3fa;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--suave)}
-.tabla .nuestro{background:#f2f7ff}
-.tabla .nuestro th{color:var(--azul)}
-.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--r)}
-.scroll .tabla{min-width:620px}
-@media(max-width:640px){
-  .scroll{overflow:visible}.scroll .tabla{min-width:0;border:0;background:none}
-  .tabla thead{display:none}.tabla,.tabla tbody,.tabla tr,.tabla th,.tabla td{display:block}
-  .tabla tr{border-top:1px solid var(--linea);padding:14px 0 8px}
-  .tabla tr.nuestro{background:#fff;border:0;border-radius:14px;margin-top:8px}
-  .tabla th{font-size:1.05rem;padding:10px 16px 4px;border:0}
-  .tabla td{border:0;padding:6px 16px}.tabla td::before{content:attr(data-h);display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--suave);font-weight:600}
+.tabla{width:100%;border-collapse:collapse;margin-top:36px}
+.tabla th,.tabla td{padding:18px 20px 18px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--linea)}
+.tabla thead th{font-weight:400;color:var(--suave);font-size:1rem;border-bottom:2px solid var(--tinta);padding-top:0}
+.tabla tbody th{font-weight:600;font-size:1.1rem;width:23%}
+.tabla .nuestro th,.tabla .nuestro td{background:var(--piedra)}
+.tabla .nuestro th{padding-left:18px}
+@media(max-width:700px){
+  .tabla thead{display:none}.tabla,.tabla tbody,.tabla tr,.tabla th,.tabla td{display:block;width:auto!important}
+  .tabla tr{border-top:1px solid var(--linea);padding:18px 0}
+  .tabla th,.tabla td{border:0;padding:0}.tabla td{display:grid;grid-template-columns:8.4em 1fr;gap:12px;margin-top:8px}
+  .tabla td::before{content:attr(data-h);color:var(--suave)}
+  .tabla tr.nuestro{background:var(--piedra);padding:18px;border:0;border-radius:6px}
+  .tabla .nuestro th{padding:0}
 }
-@media(max-width:640px){.tabla tr:not(.nuestro) th,.tabla tr:not(.nuestro) td{padding-left:0;padding-right:0}}
-.pie-tabla{font-size:.88rem;color:var(--suave);margin-top:10px}
+.nota{color:var(--suave);margin-top:20px;max-width:44em}
 
-/* sabemos */
-.lista{list-style:none;display:grid;gap:10px}
-.lista li{display:flex;gap:10px;font-size:1rem}
-.lista li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:#e2f3e9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%231f8f52' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
-.lista.pend li::before{background:#fff2d6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='5' fill='none' stroke='%23c98a00' stroke-width='2'/%3E%3Cpath d='M10 7.5v3l1.8 1.2' fill='none' stroke='%23c98a00' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.oscura{background:var(--tinta);color:#fff}
+.oscura .lead,.oscura .nota{color:#D3CABD}.oscura a{color:#fff}
+.cifras{display:grid;gap:32px;margin-top:40px}
+.cifras b{display:block;font-size:clamp(3rem,6.4vw,5.2rem);font-weight:600;line-height:1;letter-spacing:-.03em}
+.cifras p{color:#D3CABD;margin-top:10px;max-width:20em}
+@media(min-width:760px){.cifras{grid-template-columns:repeat(3,1fr)}}
 
-/* vídeos */
-.video{display:block;position:relative;border-radius:var(--r);overflow:hidden;background:#000;text-decoration:none;color:#fff;aspect-ratio:9/12}
-.video img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:transform .4s}
-.video:hover img{transform:scale(1.03)}
-.video .par{display:grid;grid-template-columns:1fr 1fr;height:100%}
-.video .par img{height:100%}
-.video .cap{position:absolute;inset:auto 0 0 0;padding:44px 16px 16px;background:linear-gradient(transparent,rgba(10,18,30,.88))}
-.video .cap b{display:block;font-size:1.05rem}
-.video .cap span{font-size:.88rem;color:#d4deec}
-.video .play{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
-.video .play::after{content:"";border-left:13px solid var(--oscuro);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
-.etiqueta{position:absolute;top:14px;left:14px;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;background:rgba(20,36,59,.75);padding:.25em .7em;border-radius:999px}
+.videos{display:grid;gap:40px;align-items:center}
+.videos .uno{max-width:330px;width:100%;margin-inline:auto}
+.video{display:block;text-decoration:none}
+.video .caja{display:block;position:relative;border-radius:6px;overflow:hidden;background:#000;aspect-ratio:9/15}
+.video img{width:100%;height:100%;object-fit:cover}
+.video .play{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center}
+.video .play::after{content:"";border-left:17px solid var(--tinta);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.video b{display:block;font-weight:600;line-height:1.3;margin-top:12px}
+.video small{display:block;font-size:.95rem;color:var(--suave);margin-top:2px}
+.video:hover b{text-decoration:underline}
+@media(min-width:900px){.videos{grid-template-columns:5fr 6fr;gap:80px}}
 
-/* datos */
-.dato{padding:0}
-.dato .n{font-size:2.2rem;font-weight:700;color:var(--azul);line-height:1}
-.dato p{font-size:1rem;color:var(--suave);margin:.5em 0}
-.dato a{font-size:.85rem}
+.punto{display:grid;gap:40px;margin-top:36px}
+.punto ul{list-style:none;margin-top:12px}
+.punto li{border-top:1px solid var(--linea);padding:14px 0}
+@media(min-width:760px){.punto{grid-template-columns:1fr 1fr;gap:64px}}
 
-/* preguntas */
-details{border-bottom:1px solid var(--linea)}
-summary{cursor:pointer;list-style:none;padding:18px 40px 18px 0;font-weight:600;position:relative}
+.faq{display:grid;gap:28px}
+details{border-bottom:1px solid #CFC5B5}
+summary{cursor:pointer;list-style:none;padding:20px 44px 20px 0;font-weight:600;font-size:1.1rem;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:6px;top:50%;width:10px;height:10px;border-right:2px solid var(--azul);border-bottom:2px solid var(--azul);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+summary::after{content:"";position:absolute;right:8px;top:50%;width:10px;height:10px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-70%) rotate(45deg)}
 details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
-details p{padding:0 0 18px;color:var(--suave);font-size:1rem}
+details p{padding:0 0 20px;color:var(--suave);max-width:40em}
+@media(min-width:900px){.faq{grid-template-columns:4fr 7fr;gap:80px;align-items:start}}
 
-/* cierre */
-.cierre{background:var(--azul);color:#fff;border-radius:28px;padding:40px 24px;text-align:left}
-.cierre h2{color:#fff}
-.cierre .lead{color:#dce7f7}
-.cierre .alta{margin-top:22px}
-.cierre .alta input[type=email]{border-color:transparent}
-.cierre .btn-p{background:var(--oscuro)}
-.cierre .btn-p:hover{background:#0d1828}
-.cierre .consent,.cierre .micro{color:#dce7f7}
-.cierre .consent a{color:#fff}
-.cierre .alta .error{color:#ffd9d6}
-.cierre .gracias{color:var(--texto)}
-@media(min-width:760px){.cierre{padding:56px}}
-
-footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:.92rem;color:var(--suave)}
+#final{padding:88px 0}
+#final .alta{margin-top:28px}
+footer{padding:36px 0 calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--linea);color:var(--suave)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
 footer img{height:36px;width:auto}
-footer nav{display:flex;gap:10px 18px;flex-wrap:wrap}footer a{display:inline-block;padding-block:4px}
+footer nav{display:flex;gap:6px 22px;flex-wrap:wrap}footer a{display:inline-flex;align-items:center;min-height:44px}
 
-/* barra fija móvil */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--linea);transform:translateY(110%);transition:transform .25s}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--papel);border-top:1px solid var(--linea);transform:translateY(110%);transition:transform .25s}
 .barra.ver{transform:none}
-.barra .btn-p{width:100%;min-height:50px}
-@media(min-width:900px){.barra{display:none}}
-
-@media(min-width:900px){
-  .hero{padding:56px 0 72px}
-  .hero .wrap{grid-template-columns:1.15fr .85fr;gap:48px}
-  section{padding:88px 0}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.barra .btn-p{width:100%;min-height:52px}
+@media(min-width:900px){.barra{display:none}section{padding:104px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <header class="top" id="top">
   <div class="wrap">
-    <a href="#" aria-label="nuvola, inicio"><img src="img/nuvola_logo.png" alt="nuvola" width="83" height="44"></a>
-    <a class="btn btn-s" href="#apuntarse" data-ir>Apuntarme</a>
+    <a href="#" aria-label="Nuvola, inicio"><img src="img/nuvola_logo.png" alt="Nuvola" width="83" height="44"></a>
+    <nav aria-label="Principal"><a href="#como">Cómo se usa</a><a href="#comparar">Comparar</a><a href="#preguntas">Preguntas</a><a href="#apuntarse" data-ir>Apuntarme</a></nav>
   </div>
 </header>
 
 <main>
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Spray de espuma para fuegos de casa</span>
-      <h1>para apagar un fuego pequeño en casa antes de que crezca.</h1>
-      <p class="lead">nuvola es un spray de espuma que se usa como un bote de laca: apuntas a la base del fuego y aprietas. Cabe en un cajón de la cocina y se maneja con una mano.</p>
-
-      <div class="estado" role="note">
-        <span class="punto" aria-hidden="true"></span>
-        <svg class="mini" viewBox="40 36 160 460" role="img" aria-label="Dibujo del bote de nuvola: un spray azul del tamaño de un bote de laca"><use href="#bote-g"/></svg>
-        <div><b>Todavía no está a la venta: lo estamos preparando.</b>Apúntate a la lista y, en cuanto lo tengamos, te escribimos los primeros para que puedas pedirlo.<small class="prov">Dibujo: diseño provisional del bote.</small></div>
-      </div>
-
-      <div id="apuntarse">
-        <form class="alta" data-lugar="portada" novalidate>
-          <div class="campo">
-            <label class="etiq" for="e1">Tu correo</label>
-            <input id="e1" type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@correo.com" required>
-            <button class="btn btn-p" type="submit">Avísame cuando salga</button>
-          </div>
-          <label class="trampa">No rellenar <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
-          <label class="consent"><input type="checkbox" name="ok" required> <span>Acepto que nuvola use mi correo solo para avisarme del lanzamiento. <a href="privacidad.html">Privacidad</a>.</span></label>
-          <p class="error" aria-live="polite"></p>
-          <p class="micro">Los de la lista tendréis un <b>10 % de descuento</b> en la primera tanda. Al apuntarte te damos ya la guía «Qué hacer en el primer minuto de un fuego en casa». Sin compromiso de compra y te das de baja cuando quieras.</p>
-        </form>
-        <div class="gracias" aria-live="polite"></div>
-      </div>
+<div class="hero">
+  <figure class="foto"><picture><source media="(max-width:899px)" srcset="img/portada-ancha.webp" width="1000" height="750"><img src="img/portada.webp" width="960" height="1120" alt="Una persona echa aceite en una sartén con el fuego encendido, en la cocina de casa" fetchpriority="high"></picture></figure>
+  <div class="texto">
+    <h1>Para apagar un fuego pequeño en casa antes de que crezca</h1>
+    <p class="lead">Un spray de espuma que se usa como un bote de laca: apuntas a la base del fuego y aprietas.</p>
+    <p class="estado">Todavía no está a la venta. Te avisamos y tendrás un 10 % en tu primer pedido.</p>
+    <div id="apuntarse">
+      <form class="alta" data-lugar="portada" novalidate>
+        <div class="campo">
+          <label class="etiq" for="e1">Tu correo</label>
+          <input id="e1" type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@correo.com" required>
+          <button class="btn btn-p" type="submit">Avísame cuando salga</button>
+        </div>
+        <label class="trampa">No rellenar <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
+        <label class="consent"><input type="checkbox" name="ok" required> <span>Acepto que Nuvola use mi correo solo para avisarme del lanzamiento. <a href="privacidad.html">Privacidad</a>.</span></label>
+        <p class="error" aria-live="polite"></p>
+        <p class="micro">El 10 % vale para la primera tanda, con envío solo a España. Al apuntarte te damos ya la guía «Qué hacer en el primer minuto de un fuego en casa». Te das de baja cuando quieras.</p>
+      </form>
+      <div class="gracias" aria-live="polite"></div>
     </div>
-
-    <div class="bote" aria-hidden="true">
-      <div class="halo"></div>
-      <svg viewBox="0 0 240 520" role="img">
-        <defs>
-          <linearGradient id="cuerpo" x1="0" x2="1">
-            <stop offset="0" stop-color="#1f4f95"/><stop offset=".35" stop-color="#3a74c6"/><stop offset=".6" stop-color="#2B63B5"/><stop offset="1" stop-color="#1b467f"/>
-          </linearGradient>
-          <linearGradient id="tapa" x1="0" x2="1">
-            <stop offset="0" stop-color="#0c1726"/><stop offset=".45" stop-color="#2a3d5a"/><stop offset="1" stop-color="#0c1726"/>
-          </linearGradient>
-          <linearGradient id="metal" x1="0" x2="1">
-            <stop offset="0" stop-color="#9aa7b8"/><stop offset=".4" stop-color="#eef2f7"/><stop offset="1" stop-color="#8794a6"/>
-          </linearGradient>
-        </defs>
-        <g id="bote-g">
-        <rect x="104" y="52" width="32" height="34" rx="6" fill="url(#tapa)"/>
-        <rect x="132" y="60" width="16" height="7" rx="3" fill="url(#tapa)"/>
-        <rect x="112" y="40" width="24" height="14" rx="4" fill="#2a3d5a"/>
-        <path d="M96 92c0-8 10-12 24-12s24 4 24 12z" fill="url(#metal)"/>
-        <path d="M48 120c0-22 26-34 72-34s72 12 72 34z" fill="url(#metal)"/>
-        <rect x="48" y="114" width="144" height="372" rx="18" fill="url(#cuerpo)"/>
-        <rect x="48" y="470" width="144" height="22" rx="10" fill="url(#metal)"/>
-        <rect x="62" y="130" width="12" height="330" rx="6" fill="#fff" opacity=".14"/>
-        <image href="img/nuvola_logo.png" x="58" y="210" width="124" height="65"/>
-        <rect x="72" y="292" width="96" height="1.5" fill="#fff" opacity=".45"/>
-        <text x="120" y="320" text-anchor="middle" font-family="Jost,sans-serif" font-size="15" font-weight="600" fill="#fff" letter-spacing=".5">spray de espuma</text>
-        <text x="120" y="342" text-anchor="middle" font-family="Jost,sans-serif" font-size="12.5" fill="#dce7f7">para fuegos en casa</text>
-        <circle cx="120" cy="414" r="15" fill="#F2B233" opacity=".95"/>
-        <path d="M120 404c4 5 7 8 7 12a7 7 0 0 1-14 0c0-3 2-5 4-7 0 3 1 4 3 4-1-3-1-6 0-9z" fill="#14243B"/>
-        </g>
-      </svg>
-      <span class="nota">diseño provisional del bote</span>
-    </div>
-  </div>
-</section>
-
-<div class="franja">
-  <div class="wrap">
-    <div class="d"><strong>109.440</strong> <span>vistas de nuestros vídeos en Instagram a 10 de diciembre</span></div>
-    <div class="d"><strong>1.ª tanda</strong> <span>pequeña: la lista va por orden de llegada</span></div>
-    <div class="d"><strong>−10 %</strong> <span>para la lista en la primera tanda</span></div>
-    <div class="d"><strong>90 días</strong> <span>para devolverlo si no lo usas</span></div>
   </div>
 </div>
 
 <section id="para-que">
   <div class="wrap">
-    <span class="eyebrow">Para qué sirve</span>
-    <h2>los fuegos que empiezan en casa sin avisar</h2>
-    <p class="lead">Casi siempre empiezan pequeños. Lo que decide cómo acaban son los primeros segundos y tener algo a mano.</p>
-    <div class="rejilla cuatro" style="margin-top:26px">
-      <div class="tarjeta">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 13h13a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M16 14h5"/><path class="f" d="M9.5 10c-1.5-1.5-.5-3.5 1-4.5 0 1.2.8 2 1.5 2.4.6-.6.7-1.4.6-2 1.3 1 1.8 2.6.9 4.1"/></svg></div>
-        <h3>sartén con aceite</h3>
-        <p>El aceite que se prende es el caso típico de cocina. Con agua, el fuego salta hacia arriba.</p>
-      </div>
-      <div class="tarjeta">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="14" height="7" rx="2"/><path d="M17 12.5h4M7 9V6M11 9V6"/><path class="f" d="M7 19.5c1-.6 1.5-1.4 1.3-2.3M12 19.5c1-.6 1.5-1.4 1.3-2.3"/></svg></div>
-        <h3>cargador o regleta</h3>
-        <p>Un cargador que se calienta o una regleta con demasiadas cosas enchufadas.</p>
-      </div>
-      <div class="tarjeta">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M12 10V8"/><path class="f" d="M12 7c-1.4-1.1-1.2-2.8 0-4 1.2 1.2 1.4 2.9 0 4z"/></svg></div>
-        <h3>velas y Navidad</h3>
-        <p>Una vela cerca de una cortina, el árbol, las luces que se quedan encendidas.</p>
-      </div>
-      <div class="tarjeta">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.3 12a1 1 0 0 1-1 .9H7.3a1 1 0 0 1-1-.9z"/><path d="M3.5 8h17"/><path class="f" d="M12 6c-1.3-1-1.1-2.6 0-3.7 1.1 1.1 1.3 2.7 0 3.7z"/></svg></div>
-        <h3>papelera o mesa</h3>
-        <p>Una papelera, un mantel o un trapo de cocina que coge fuego en un despiste.</p>
-      </div>
+    <h2>Los fuegos de casa empiezan así de pequeños</h2>
+    <p class="lead">Actuar pronto y tener algo a mano ayuda a que se queden en un susto.</p>
+    <div class="usos">
+      <div><img src="img/uso-aceite.webp" width="720" height="900" loading="lazy" alt="Una sartén con aceite vista desde arriba, sobre la cocina de gas"><h3>La sartén con aceite</h3><p>Si se prende y le echas agua, la llama salta hacia arriba.</p></div>
+      <div><img src="img/uso-vela.webp" width="720" height="900" loading="lazy" alt="Una vela encendida rodeada de libros abiertos"><h3>La vela encendida</h3><p>Cerca de unos libros, una cortina o el árbol de Navidad.</p></div>
+      <div><img src="img/uso-cargador.webp" width="720" height="900" loading="lazy" alt="Un móvil cargando boca arriba sobre una mesa de madera"><h3>El móvil cargando</h3><p>Junto a una manta o en una regleta con demasiadas cosas. Aquí, primero corta la corriente: aún no sabemos si Nuvola servirá para esto.</p></div>
     </div>
-    <p class="aviso"><b>Lo importante:</b> nuvola es para un fuego que acaba de empezar. Si el fuego ya es grande o hay humo que no te deja ver, sal de casa, cierra la puerta y llama al 112.</p>
+    <p class="nota"><strong>Si el fuego ya es grande o el humo no te deja ver, no intentes apagarlo:</strong> sal de casa, cierra la puerta y llama al 112.</p>
   </div>
 </section>
 
-<section id="como" style="background:#fff">
+<section id="como" class="piedra">
   <div class="wrap">
-    <span class="eyebrow">Cómo se usará</span>
-    <h2>tres gestos, una mano</h2>
-    <div class="pasos" style="margin-top:22px">
-      <div class="paso"><h3>quitas el seguro</h3><p>Lo coges del cajón y quitas el seguro con el pulgar, sin instrucciones que leer en ese momento.</p></div>
-      <div class="paso"><h3>apuntas a la base</h3><p>A un metro o metro y medio, a donde nace la llama, no a la punta.</p></div>
-      <div class="paso"><h3>aprietas y barres</h3><p>Mueves el chorro de lado a lado hasta que la espuma cubra el fuego. Luego retiras el calor si puedes.</p></div>
-    </div>
+    <h2>Así se usará: tres gestos y una sola mano</h2>
+    <ol class="pasos">
+      <li><h3>Quitas el seguro</h3><p>Lo coges del cajón y lo dejas listo.</p></li>
+      <li><h3>Apuntas a la base</h3><p>A donde nace la llama, no a la punta. La distancia exacta irá escrita en el bote.</p></li>
+      <li><h3>Aprietas y barres</h3><p>De lado a lado, hasta que la espuma cubra el fuego.</p></li>
+    </ol>
   </div>
 </section>
 
 <section id="comparar">
   <div class="wrap">
-    <span class="eyebrow">Comparado con lo que hay</span>
-    <h2>qué tienes a mano hoy cuando algo se prende</h2>
-    <p class="lead" style="margin-bottom:22px">Cada opción tiene su sitio. nuvola está pensado para el que no tiene nada en casa o tiene un extintor que nadie se atreve a usar.</p>
-    <div class="scroll">
-      <table class="tabla">
-        <thead><tr><th></th><th>¿Sirve con aceite?</th><th>¿Se usa sin práctica?</th><th>¿Cómo queda la cocina?</th></tr></thead>
-        <tbody>
-          <tr><th>Agua</th><td data-h="¿Sirve con aceite?">No. Proyecta el aceite ardiendo y el fuego crece.</td><td data-h="¿Se usa sin práctica?">Sí, pero es justo lo que no hay que hacer.</td><td data-h="¿Cómo queda la cocina?">Mojada.</td></tr>
-          <tr><th>Extintor clásico de polvo</th><td data-h="¿Sirve con aceite?">No es el adecuado: para aceite, busca la letra F en la etiqueta.</td><td data-h="¿Se usa sin práctica?">Pesa más y mucha gente no sabe usarlo con los nervios.</td><td data-h="¿Cómo queda la cocina?">Llena de polvo fino por todas partes.</td></tr>
-          <tr><th>Manta ignífuga</th><td data-h="¿Sirve con aceite?">Sí, para tapar la sartén.</td><td data-h="¿Se usa sin práctica?">Sí, si está colgada cerca.</td><td data-h="¿Cómo queda la cocina?">Limpia. Solo sirve para lo que se puede tapar.</td></tr>
-          <tr class="nuestro"><th>nuvola (espuma)</th><td data-h="¿Sirve con aceite?">Pensado para fuegos de aceite de cocina.</td><td data-h="¿Se usa sin práctica?">Sí: se usa como un bote de laca.</td><td data-h="¿Cómo queda la cocina?">Espuma que se recoge con un trapo.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="pie-tabla">nuvola no sustituye al extintor que te exija la ley en un local o una comunidad. Es para tener a mano en casa.</p>
+    <h2>Qué opciones hay si algo se prende</h2>
+    <table class="tabla">
+      <thead><tr><th></th><th>Con aceite ardiendo</th><th>Sin haberlo usado nunca</th><th>La cocina después</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Agua</th><td data-h="Con aceite">Nunca: el fuego crece</td><td data-h="Sin práctica">Fácil, y por eso es peligroso</td><td data-h="Después">Mojada</td></tr>
+        <tr><th scope="row">Extintor de polvo</th><td data-h="Con aceite">No es el adecuado. Para aceite, busca la letra F en la etiqueta</td><td data-h="Sin práctica">Pesa más y cuesta con los nervios</td><td data-h="Después">Polvo fino por todas partes</td></tr>
+        <tr><th scope="row">Manta ignífuga</th><td data-h="Con aceite">Sí, para tapar la sartén</td><td data-h="Sin práctica">Sí, si está colgada cerca</td><td data-h="Después">Limpia</td></tr>
+        <tr class="nuestro"><th scope="row">Nuvola, aún no a la venta</th><td data-h="Con aceite">Pensado para fuegos de aceite de cocina</td><td data-h="Sin práctica">Se usará como un bote de laca</td><td data-h="Después">Será espuma, que se recoge con un trapo</td></tr>
+      </tbody>
+    </table>
+    <p class="pie-foto">Lo de Nuvola es lo previsto: faltan las pruebas. No sustituye al extintor que exija la ley. Sobre el polvo y el aceite: <a href="https://issl.carm.es/wp-content/uploads/fd-106.pdf" target="_blank" rel="noopener">ficha de seguridad de la Región de Murcia</a>.</p>
   </div>
 </section>
 
-<section id="estado" style="background:#fff">
+<section id="datos" class="oscura">
   <div class="wrap">
-    <span class="eyebrow">Transparencia</span>
-    <h2>en qué punto estamos</h2>
-    <p class="lead" style="margin-bottom:24px">Preferimos contarte lo que ya está decidido y lo que todavía no, antes que prometerte algo que luego cambie.</p>
-    <div class="rejilla dos">
-      <div class="tarjeta">
-        <h3>ya decidido</h3>
-        <ul class="lista" style="margin-top:12px">
-          <li>Será un spray de espuma, no de polvo.</li>
-          <li>Pensado para fuegos de sólidos (papel, tela, madera) y de aceite de cocina.</li>
-          <li>Tamaño de bote de laca, para guardarlo en un cajón y usarlo con una mano.</li>
-          <li>La primera tanda será pequeña y la lista tendrá prioridad, por orden de llegada.</li>
-          <li>Los de la lista tendréis un 10 % de descuento en la primera tanda, y un 15 % si alguien se apunta con vuestro enlace.</li>
-          <li>90 días para devolverlo: si no lo has usado y no te convence, te devolvemos el dinero.</li>
-        </ul>
-      </div>
-      <div class="tarjeta">
-        <h3>lo que aún cerramos</h3>
-        <ul class="lista pend" style="margin-top:12px">
-          <li>El precio final. La lista lo sabrá antes que nadie.</li>
-          <li>La fecha de la primera tanda.</li>
-          <li>Las pruebas y certificados con los que saldrá. Los publicaremos aquí cuando los tengamos en la mano.</li>
-          <li>Si se podrá usar sobre aparatos enchufados. Hasta tenerlo probado, no lo prometemos.</li>
-        </ul>
-      </div>
+    <h2>Por qué conviene estar preparado en casa</h2>
+    <div class="cifras">
+      <div><b>165</b><p>personas murieron en 2025 en España por incendios dentro de su casa.</p></div>
+      <div><b>4 de 5</b><p>víctimas murieron por el humo, no por las llamas.</p></div>
+      <div><b>La mitad</b><p>de las muertes en viviendas ocurrió de noche.</p></div>
     </div>
+    <p class="nota">Por eso, además de un spray, en casa hace falta un detector de humo. Estudio de víctimas de incendios 2025: <a href="https://www.fundacionmapfre.org/publicaciones/todas/estudio-victimas-incendios-en-espana/" target="_blank" rel="noopener">Fundación MAPFRE</a> y <a href="https://www.tecnifuego.org/comunicacion/aptb-y-fundacion-mapfre-presentan-el-estudio-de-victimas-de-incendios-en-espana-2025" target="_blank" rel="noopener">Tecnifuego</a>.</p>
   </div>
 </section>
 
 <section id="videos">
-  <div class="wrap">
-    <span class="eyebrow">En Instagram</span>
-    <h2>lo que estamos enseñando</h2>
-    <p class="lead" style="margin-bottom:22px">Lo que pasa en los primeros segundos de un fuego en casa, contado en vídeos cortos.</p>
-    <div class="rejilla dos" style="max-width:760px">
-      <a class="video" href="https://www.instagram.com/reel/DgpUunnPlLv/" target="_blank" rel="noopener" data-video="dormitorio">
-        <img src="img/reel-dormitorio.jpg" alt="Un niño apaga con un spray un fuego pequeño en la estantería de su cuarto mientras su hermana mira desde la cama" loading="lazy" width="540" height="960">
-        <span class="etiqueta">Reel · hecho con IA</span><span class="play" aria-hidden="true"></span>
-        <span class="cap"><b>Cuando el fuego empieza en el cuarto de los niños</b><span>28.800 reproducciones</span></span>
-      </a>
-      <a class="video" href="https://www.instagram.com/reel/DgnCIq0TMCI/" target="_blank" rel="noopener" data-video="agua-spray">
-        <img src="img/reel-aceite.jpg" alt="Un fuego de aceite en una sartén apagándose con un spray de espuma" loading="lazy" width="540" height="960">
-        <span class="etiqueta">Reel · hecho con IA</span><span class="play" aria-hidden="true"></span>
-        <span class="cap"><b>Agua contra espuma en una sartén con aceite</b><span>8.900 reproducciones</span></span>
-      </a>
+  <div class="wrap videos">
+    <div>
+      <h2>124.354 vistas en Instagram</h2>
+      <p class="lead">Es la suma de nuestros vídeos a 24 de diciembre de 2026. Cuentan lo que pasa en los primeros segundos de un fuego en casa y están hechos con IA.</p>
+      <p style="margin-top:20px"><a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Ver todos en @extintores.nuvola</a></p>
     </div>
-    <p style="margin-top:16px"><a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Ver todos los vídeos en @extintores.nuvola</a></p>
-  </div>
-</section>
-
-<section id="datos">
-  <div class="wrap">
-    <span class="eyebrow">Datos oficiales</span>
-    <h2>por qué importan los primeros segundos</h2>
-    <p class="lead" style="margin-bottom:22px">Estudio de víctimas de incendios en España 2025, de la Asociación Profesional de Técnicos de Bomberos y Fundación MAPFRE.</p>
-    <div class="rejilla cuatro">
-      <div class="dato"><div class="n">165</div><p>personas murieron en 2025 por incendios dentro de su casa, el 73 % de todas las víctimas.</p></div>
-      <div class="dato"><div class="n">4 de 5</div><p>víctimas murieron por el humo, no por las llamas.</p></div>
-      <div class="dato"><div class="n">la mitad</div><p>de las muertes en viviendas ocurrió de noche.</p></div>
-      <div class="dato"><div class="n">1.ª causa</div><p>probable de los incendios mortales: aparatos y equipos eléctricos.</p></div>
+    <div class="uno">
+      <a class="video" href="https://www.instagram.com/reel/DgnCIq0TMCI/" target="_blank" rel="noopener" data-video="agua-spray"><span class="caja"><img src="img/reel-aceite.jpg" alt="Una sartén con aceite ardiendo y un spray de espuma" loading="lazy" width="540" height="960"><span class="play" aria-hidden="true"></span></span><b>Agua contra espuma en una sartén</b><small>9.019 vistas</small></a>
     </div>
-    <p class="pie-tabla">Fuentes: <a href="https://www.fundacionmapfre.org/publicaciones/todas/estudio-victimas-incendios-en-espana/" target="_blank" rel="noopener">Fundación MAPFRE</a> y <a href="https://www.tecnifuego.org/comunicacion/aptb-y-fundacion-mapfre-presentan-el-estudio-de-victimas-de-incendios-en-espana-2025" target="_blank" rel="noopener">Tecnifuego</a>. Por eso, además de nuvola, en casa hace falta un detector de humo.</p>
   </div>
 </section>
 
-<section id="preguntas" style="background:#fff">
-  <div class="wrap" style="max-width:780px">
-    <span class="eyebrow">Preguntas</span>
-    <h2>lo que nos estáis preguntando</h2>
-    <details><summary>¿Cuándo sale?</summary><p>Estamos preparando la primera tanda. No te damos una fecha que no podamos cumplir: los de la lista recibiréis un correo en cuanto esté lista, antes de que se anuncie en ningún otro sitio.</p></details>
-    <details><summary>¿Cuánto va a costar?</summary><p>El precio aún no está cerrado. Será lo primero que sepa la lista, y podrás decidir entonces si lo quieres. Los de la lista tendréis un 10 % de descuento sobre ese precio en la primera tanda.</p></details>
-    <details><summary>¿Cómo consigo el 15 %?</summary><p>Al apuntarte te damos tu enlace. Si al menos una persona se apunta a la lista con él, tu descuento sube del 10 % al 15 %. Vale para tu primer pedido de la primera tanda, con el correo con el que te apuntaste, y no se suma a otras ofertas.</p></details>
-    <details><summary>¿Y si no me convence?</summary><p>Tienes 90 días desde que lo recibes para devolverlo si no lo has usado, y te devolvemos el dinero. Si lo has tenido que usar en un fuego, cuéntanoslo: queremos saber cómo fue.</p></details>
-    <details><summary>¿Me comprometo a algo si me apunto?</summary><p>No. Apuntarte es gratis. Te escribimos cuando esté disponible y tú decides si lo compras. Puedes darte de baja cuando quieras.</p></details>
-    <details><summary>¿Sirve para una sartén con aceite?</summary><p>Está pensado para eso, entre otras cosas. Lo que nunca hay que echar a un aceite ardiendo es agua. Si puedes, apaga también el fuego de la cocina y tapa la sartén.</p></details>
-    <details><summary>¿Y si el fuego es en algo enchufado?</summary><p>Si puedes, desenchúfalo o baja el diferencial primero. Te diremos con las pruebas en la mano si el bote final se puede usar sobre aparatos con corriente. Mientras no lo tengamos confirmado, no lo prometemos.</p></details>
-    <details><summary>¿Cómo se limpia después?</summary><p>La espuma se recoge con papel de cocina o un trapo húmedo, sin el polvo fino que deja un extintor clásico. Con el bote irán las indicaciones exactas.</p></details>
-    <details><summary>¿Y si hay niños en casa?</summary><p>Guárdalo en un cajón alto o un armario que conozcan los adultos de la casa, lejos de los fogones y del calor. Y enséñales lo más importante: si ven fuego, salir y avisar.</p></details>
-    <details><summary>¿Caduca?</summary><p>Sí, como todos los aerosoles de este tipo. La fecha exacta vendrá impresa en el bote.</p></details>
-    <details><summary>¿Sustituye a un extintor?</summary><p>No. Es para apagar un fuego que acaba de empezar en casa. Si el fuego ya es grande, sal, cierra la puerta y llama al 112.</p></details>
-    <details><summary>¿Quiénes sois?</summary><p>Somos nuvola, una marca pequeña que nace en España para que en cada casa haya algo a mano el día que hace falta. Puedes escribirnos por privado en <a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Instagram</a>.</p></details>
-  </div>
-</section>
-
-<section id="final">
+<section id="estado" class="piedra">
   <div class="wrap">
-    <div class="cierre">
-      <span class="eyebrow" style="color:#fff">Lista de espera</span>
-      <h2 style="margin-top:.4em">que el primer bote vaya a tu cocina</h2>
-      <p class="lead">La primera tanda es pequeña. Si te apuntas ahora, te escribimos antes que a nadie cuando esté lista.</p>
-      <form class="alta" data-lugar="final" novalidate>
+    <h2>En qué punto estamos</h2>
+    <div class="punto">
+      <div><h3>Ya está decidido</h3><ul>
+        <li>Será de espuma, no de polvo.</li>
+        <li>Para sólidos (papel, tela, madera) y aceite de cocina.</li>
+        <li>Del tamaño de un bote de laca.</li>
+        <li>La primera tanda será pequeña y la lista va antes, por orden de llegada.</li></ul></div>
+      <div><h3>Todavía lo estamos cerrando</h3><ul>
+        <li>El precio y la fecha de la primera tanda.</li>
+        <li>El diseño final del bote.</li>
+        <li>Las pruebas y certificados. Los publicaremos aquí cuando los tengamos en la mano.</li>
+        <li>Si se podrá usar sobre aparatos enchufados.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap faq">
+    <h2>Preguntas frecuentes</h2>
+    <div><details><summary>¿Cuándo sale y cuánto va a costar?</summary><p>Estamos preparando la primera tanda y el precio aún no está cerrado. No te damos una fecha que no podamos cumplir: la lista recibirá las dos cosas por correo antes de que se anuncien en ningún otro sitio.</p></details><details><summary>¿Sirve para una sartén con aceite?</summary><p>Está pensado para eso, entre otras cosas. Lo que nunca hay que echar a un aceite ardiendo es agua. Si puedes, apaga también el fuego de la cocina y tapa la sartén.</p></details><details><summary>¿Y si el fuego es en algo enchufado?</summary><p>Si puedes, desenchúfalo o baja el interruptor general de la luz primero. Te diremos con las pruebas en la mano si el bote final se puede usar sobre aparatos con corriente. Mientras no lo tengamos confirmado, no lo prometemos.</p></details><details><summary>¿Sustituye a un extintor?</summary><p>No. Es para apagar un fuego que acaba de empezar en casa, y tampoco sustituye al extintor que te exija la ley en un local o una comunidad.</p></details><details><summary>¿Cómo se limpia después?</summary><p>La espuma se recoge con papel de cocina o un trapo húmedo, sin el polvo fino que deja un extintor clásico. Con el bote irán las indicaciones exactas.</p></details><details><summary>¿Dónde lo guardo si hay niños?</summary><p>En un cajón alto o un armario que conozcan los adultos de la casa, lejos de los fogones y del calor. Y enséñales lo más importante: si ven fuego, salir y avisar.</p></details><details><summary>¿Qué descuento tengo y cómo llego al 15 %?</summary><p>Por estar en la lista, un 10 % en la primera tanda. Al apuntarte te damos tu enlace: si al menos una persona se apunta con él, sube al 15 %. Vale para tu primer pedido de la primera tanda, con el correo con el que te apuntaste, y no se suma a otras ofertas.</p></details><details><summary>¿Y si no me convence?</summary><p>Tienes 90 días desde que lo recibes para devolverlo si no lo has usado, y te devolvemos el dinero. Apuntarte a la lista es gratis y no te compromete a comprar.</p></details><details><summary>¿Quiénes sois?</summary><p>Nuvola es una marca pequeña de Madrid que nace para que en cada casa haya algo a mano el día que hace falta. Puedes escribirnos por privado en <a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Instagram</a>.</p></details></div>
+  </div>
+</section>
+
+<section id="final" class="piedra">
+  <div class="wrap">
+    <h2>Que el primer bote vaya a tu cocina</h2>
+    <p class="lead">Te escribimos antes que a nadie cuando la primera tanda esté lista.</p>
+    <form class="alta" data-lugar="final" novalidate>
         <div class="campo">
-          <label class="etiq" for="e2" style="color:#fff">Tu correo</label>
+          <label class="etiq" for="e2">Tu correo</label>
           <input id="e2" type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@correo.com" required>
           <button class="btn btn-p" type="submit">Avísame cuando salga</button>
         </div>
         <label class="trampa">No rellenar <input type="text" name="web" tabindex="-1" autocomplete="off"></label>
-        <label class="consent"><input type="checkbox" name="ok" required> <span>Acepto que nuvola use mi correo solo para avisarme del lanzamiento. <a href="privacidad.html">Privacidad</a>.</span></label>
+        <label class="consent"><input type="checkbox" name="ok" required> <span>Acepto que Nuvola use mi correo solo para avisarme del lanzamiento. <a href="privacidad.html">Privacidad</a>.</span></label>
         <p class="error" aria-live="polite"></p>
         <p class="micro">Sin compromiso de compra. Te das de baja cuando quieras.</p>
       </form>
       <div class="gracias" aria-live="polite"></div>
-    </div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <img src="img/nuvola_logo.png" alt="nuvola" width="68" height="36">
-    <nav>
-      <a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Instagram</a>
-      <a href="privacidad.html">Privacidad</a>
-      <a href="aviso-legal.html">Aviso legal</a>
-    </nav>
-    <span>nuvola · Madrid · 2026</span>
+    <img src="img/nuvola_logo.png" alt="Nuvola" width="68" height="36">
+    <nav aria-label="Pie"><a href="https://www.instagram.com/extintores.nuvola/" target="_blank" rel="noopener">Instagram</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a></nav>
+    <span>Nuvola, Madrid, 2026</span>
   </div>
 </footer>
 
@@ -512,7 +357,7 @@ footer nav{display:flex;gap:10px 18px;flex-wrap:wrap}footer a{display:inline-blo
     caja.innerHTML='<h3>Ya estás en la lista.</h3><p>Te escribiremos en cuanto la primera tanda esté lista. Mira también la carpeta de promociones por si acaso.</p>'+
       '<p class="premio"><b>Tienes reservado un 10 % de descuento.</b>Si alguien se apunta con tu enlace, sube al 15 %.</p>'+
       '<p><a href="guia.html" target="_blank" rel="noopener" style="font-weight:600">Abrir tu guía: qué hacer en el primer minuto</a></p>'+
-      '<p style="margin:0;color:var(--texto);font-weight:600">Una pregunta rápida: ¿dónde lo pondrías primero?</p><div class="chips"></div><p class="ok-encuesta"></p>'+
+      '<p style="margin:0;color:var(--tinta);font-weight:600">Una pregunta rápida: ¿dónde lo pondrías primero?</p><div class="chips"></div><p class="ok-encuesta"></p>'+
       '<a class="btn btn-wa" target="_blank" rel="noopener">Pasar mi enlace por WhatsApp</a>'+
       '<p style="margin:.9em 0 .2em;font-size:.9rem">O copia tu enlace:</p><div class="enlace"><input type="text" readonly aria-label="Tu enlace"><button type="button" class="chip">Copiar</button></div>';
     var chips=caja.querySelector('.chips'), ok=caja.querySelector('.ok-encuesta');
@@ -543,7 +388,7 @@ footer nav{display:flex;gap:10px 18px;flex-wrap:wrap}footer a{display:inline-blo
       err.textContent=''; btn.disabled=true; btn.textContent='Apuntando...';
       var lugar=f.getAttribute('data-lugar');
       fetch(ALTA,{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.1878350509':'alta','entry.1676421252':mail,'entry.2067700846':origen,'entry.1499414981':lugar+' | '+esIG+' | '+(ref||'-'),'entry.1937923385':sesion})})
-      .then(function(){ 
+      .then(function(){
         f.style.display='none'; gracias(f.nextElementSibling,lugar);
         document.getElementById('barra').remove();
         document.querySelectorAll('[data-ir]').forEach(function(a){a.textContent='En la lista'}); })
